@@ -1,0 +1,13 @@
+[package]
+name = "chip8-console-runner"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = { workspace = true }
+chip8 = { path = "../.." }
+clap = { workspace = true, features = ["derive"] }
+derive_more = { version = "2.0.1", features = ["from"] }
+device_query = "4.0.1"
+rand = { workspace = true }
+ratatui = { version = "0.29.0", features = ["all-widgets", "unstable-widget-ref"] }

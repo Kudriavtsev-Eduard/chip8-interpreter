@@ -1,0 +1,10 @@
+[package]
+name = "chip8"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+thiserror = { version = "2.0.17", default-features = false }
+
+[dev-dependencies]
+rand = { workspace = true }
