@@ -5,7 +5,7 @@ edition = "2024"
 
 [dependencies]
 anyhow = { workspace = true }
-chip8 = { path = "../.." }
+chip8 = { path = "../../.." }
 clap = { workspace = true, features = ["derive"] }
 derive_more = { version = "2.0.1", features = ["from"] }
 device_query = "4.0.1"
